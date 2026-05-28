@@ -431,7 +431,8 @@ func thumbnailer(args []string) error {
 	termCols := int(ws.Col)
 	cellX, cellY := int(ws.Xpixel)/int(ws.Col), int(ws.Ypixel)/int(ws.Row)
 
-	imagesPerRow := termCols / (cols + 1)
+	cols = min(cols, termCols)
+	imagesPerRow := (termCols + 1) / (cols + 1)
 
 	var files, dirs []string
 	if len(args) == 0 {
