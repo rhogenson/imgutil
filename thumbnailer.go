@@ -28,7 +28,7 @@ import (
 
 var (
 	x = flag.Int("x", 15, "set image width in columns")
-	m = flagPrintMode(flag.CommandLine, "m", modeBlock24, "one of 'block', 'block24', or 'sixel'")
+	m = flagPrintMode(flag.CommandLine, "m", modeSixel, "one of 'block', 'block24', or 'sixel'")
 )
 
 type printMode int
