@@ -246,7 +246,7 @@ func thumbnailer(args []string) error {
 
 func main() {
 	flag.Usage = func() {
-		fmt.Fprintf(os.Stderr, "Usage: icat FILE\n")
+		fmt.Fprintf(os.Stderr, "Usage: thumbnailer [FILE]...\n")
 	}
 	flag.Parse()
 
