@@ -6,5 +6,5 @@ golang.org/x/image v0.28.0 h1:gdem5JW1OLS4FbkWgLO+7ZeFzYtL3xClb97GaUzYMFE=
 golang.org/x/image v0.28.0/go.mod h1:GUJYXtnGKEUgggyzh+Vxt+AviiCcyiwpsl8iQ8MvwGY=
 golang.org/x/sys v0.45.0 h1:dO4czNzziLiiXplLQgBCEpCvXQ3dnkn0SdaZSYdQ+FY=
 golang.org/x/sys v0.45.0/go.mod h1:4GL1E5IUh+htKOUEOaiffhrAeqysfVGipDYzABqnCmw=
-roseh.moe/pkg/sixel v0.1.1 h1:F7N7ssbRz8i1pmY1Yz1CIw6dfLl64A+QsXaiufZbQTM=
-roseh.moe/pkg/sixel v0.1.1/go.mod h1:DX/c+l3VYm+yXoACY+HXl2gLV5o5iAG6gkHeDddTSrQ=
+roseh.moe/pkg/sixel v0.1.2 h1:dSRcqJ+sw8g3UdzFyGT+s9IZsWoR/bOBHoNuQh8HfsI=
+roseh.moe/pkg/sixel v0.1.2/go.mod h1:DX/c+l3VYm+yXoACY+HXl2gLV5o5iAG6gkHeDddTSrQ=
