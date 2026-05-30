@@ -132,7 +132,7 @@ func printImg(w io.Writer, img image.Image) {
 	case modeBlock24:
 		sixel.PrintBlock(w, img)
 	case modeSixel:
-		sixel.Print(w, img)
+		sixel.Print(w, img, nil)
 	default:
 		panic("invalid mode")
 	}
