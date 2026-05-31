@@ -1,4 +1,4 @@
-module roseh.moe/cmd/thumbnailer
+module roseh.moe/cmd/ils
 
 go 1.26.3
 
