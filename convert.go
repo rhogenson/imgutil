@@ -113,7 +113,7 @@ func run() error {
 	case "gif":
 		err = gif.Encode(outputFile, input, nil)
 	case "jpeg", "jpg":
-		err = jpeg.Encode(outputFile, input, nil)
+		err = jpeg.Encode(outputFile, input, &jpeg.Options{Quality: 100})
 	case "png":
 		err = png.Encode(outputFile, input)
 	case "bmp":
