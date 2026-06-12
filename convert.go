@@ -137,6 +137,7 @@ Supported formats:
   tiff
   webp (input only)
 `)
+		flag.PrintDefaults()
 	}
 	flag.Parse()
 
