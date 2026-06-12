@@ -136,6 +136,7 @@ Supported formats:
   bmp
   tiff
   webp (input only)
+
 `)
 		flag.PrintDefaults()
 	}
