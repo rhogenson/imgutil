@@ -1,7 +1,12 @@
-# ils
+# Image utilities for the command line
 
-Like ls but for images
+Included utilities:
+
+ - ils: like ls but for images
+ - icat: display images in the terminal
+ - convert: convert between formats or resize images
+ - itest: check image properties
 
 ```
-go install roseh.moe/cmd/ils@latest
+go install roseh.moe/cmd/imgutil/...@latest
 ```

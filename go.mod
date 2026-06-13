@@ -1,4 +1,4 @@
-module roseh.moe/cmd/ils
+module roseh.moe/cmd/imgutil
 
 go 1.26.3
 
